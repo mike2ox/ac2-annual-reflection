@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" preserveAspectRatio="xMidYMid slice">
+ <rect width="400" height="560" fill="#f7f6f2"/>
+ <defs><g id="ink-leaf" fill="none" stroke="#60625f" stroke-width="1.1" stroke-linecap="round"><path d="M0 0Q-19-17-7-39Q13-30 0 0Z"/><path d="M0 0-7-39"/><path d="m-1-12-8-11m10 9 3-10m-3 2-6-9" stroke-width=".6"/></g></defs>
+ <g fill="none" stroke="#62615d" stroke-width="1.1" stroke-linecap="round">
+  <path d="M390-5Q347 43 356 101Q363 150 393 171M388 14Q322 33 289 78M393 51Q349 65 335 112M397 92Q369 112 370 150M-4 566Q62 506 49 446Q36 389 12 349M3 539Q88 523 131 482M2 488Q66 466 70 412M0 434Q37 415 39 371"/>
+  <path d="M357 112q-31 30-31 70M50 447q39-39 40-91" stroke-width=".7"/>
+ </g>
+ <g opacity=".82"><use href="#ink-leaf" transform="translate(365 42) rotate(24)"/><use href="#ink-leaf" transform="translate(342 67) rotate(-52) scale(.85)"/><use href="#ink-leaf" transform="translate(324 91) rotate(29) scale(.9)"/><use href="#ink-leaf" transform="translate(357 120) rotate(-44) scale(.9)"/><use href="#ink-leaf" transform="translate(374 156) rotate(27) scale(.65)"/><use href="#ink-leaf" transform="translate(51 514) rotate(62)"/><use href="#ink-leaf" transform="translate(80 493) rotate(-25) scale(.8)"/><use href="#ink-leaf" transform="translate(49 458) rotate(44) scale(.95)"/><use href="#ink-leaf" transform="translate(43 415) rotate(-35) scale(.9)"/><use href="#ink-leaf" transform="translate(23 381) rotate(31) scale(.7)"/><use href="#ink-leaf" transform="translate(112 484) rotate(70) scale(.7)"/></g>
+ <g fill="none" stroke="#77736c" stroke-width=".7" opacity=".55"><path d="M358 18q-8 12-20 17m18-3q-11 12-24 16m-276 481q20-12 25-33m-57 36q17-13 23-28"/></g>
+</svg>

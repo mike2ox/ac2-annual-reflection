@@ -1,0 +1,41 @@
+.design-blossom{--card-art:url('card-art/blossom.svg')}
+.design-ink{--card-art:url('card-art/ink.svg')}
+.design-forest{--card-art:url('card-art/forest.svg')}
+.design-celestial{--card-art:url('card-art/celestial.svg')}
+.design-wave{--card-art:url('card-art/wave.svg')}
+.design-collage{--card-art:url('card-art/collage.svg')}
+.design-deco{--card-art:url('card-art/deco.svg')}
+.memory-card,.promise-summary{background-color:var(--card-color)}
+.design-art.memory-card,.design-art.promise-summary{background-color:var(--card-color)!important;background-image:var(--card-art)!important;background-size:cover!important;background-position:center!important}
+.design-art.flip-scene.memory-card{background:transparent!important;background-image:none!important}
+.design-art.flip-scene .flip-face{background-color:var(--card-color)!important;background-image:var(--card-art)!important;background-size:cover!important;background-position:center!important}
+.design-art .card-meta,.design-art .card-bottom{position:relative;z-index:1}
+.design-art .card-meta{display:inline-block;width:fit-content;padding:3px 6px;border-radius:4px;background:#fffaf0d9;color:#334e4a}
+.design-art .card-bottom{background:#fffaf0d9;border-radius:4px;padding:3px 6px;color:#334e4a}
+.design-art .face-top>span,.design-art .face-bottom>span{background:#fffaf0d9;border-radius:4px;padding:3px 6px;color:#334e4a}
+.design-art .card-title,.design-art .card-text,.design-art .promise-event,.design-art .flip-face strong,.design-art .flip-face textarea{position:relative;z-index:1}
+.design-art .card-title,.design-art .card-text,.design-art .promise-event,.design-art .flip-face strong,.design-art .flip-face textarea,.design-art.promise-summary strong,.design-art.promise-summary p{background:#fffaf0df;border-radius:7px;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:5px 8px}
+.design-art .card-title,.design-art .card-text,.design-art .promise-event,.design-art .flip-face strong{width:fit-content;max-width:100%}
+.design-art .flip-face textarea{width:100%;padding:18px 12px;min-height:0}
+.design-art .card-title,.design-art .flip-face strong{color:#233f3d;text-shadow:0 1px 0 #fff9}
+.design-art .flip-face textarea,.design-art .flip-face textarea::placeholder{color:#31514c}
+.design-art .flip-face::before{opacity:.025}
+.design-art .corner-icon.trash{background:#fffaf0c9;color:#31594f;border-radius:50%}
+.design-art.promise-summary span,.design-art.promise-summary strong,.design-art.promise-summary p{color:#2b4844}
+.design-art.promise-summary span{align-self:flex-start;width:auto;background:#fffaf0df;border-radius:5px;padding:3px 6px}
+.design-art.promise-summary strong,.design-art.promise-summary p{width:100%}
+.design-picker{width:min(100%,760px);margin:19px auto 0;display:flex;gap:9px;overflow-x:auto;padding:5px 6px 12px;scrollbar-color:#d5c58a #18372b}
+.design-choice{flex:0 0 78px;padding:5px;border:1px solid #e7d6a87d;border-radius:9px;background:#ffffff13;color:#e5eadf;text-align:center}
+.design-choice:hover{background:#ffffff25}
+.design-choice[aria-pressed="true"]{outline:2px solid #edce82;outline-offset:2px;background:#ffffff24}
+.design-choice .swatch{display:block;height:84px;border-radius:5px;background-color:var(--card-color);background-image:var(--card-art);background-size:cover;background-position:center;box-shadow:0 4px 9px #08241a60}
+.design-choice .choice-name{display:block;font-size:12px;margin-top:7px;white-space:nowrap}
+.design-picker-label{color:#d3decf;font-size:13px;text-align:center;margin:14px 0 0}
+@media(max-width:650px){.design-choice{flex-basis:65px}.design-choice .swatch{height:76px}.design-choice .choice-name{font-size:11px}}
+.design-land-blossom{--card-art:url('card-art/land-blossom.svg')}
+.design-land-ink{--card-art:url('card-art/land-ink.svg')}
+.design-land-forest{--card-art:url('card-art/land-forest.svg')}
+.design-land-celestial{--card-art:url('card-art/land-celestial.svg')}
+.design-land-wave{--card-art:url('card-art/land-wave.svg')}
+.design-land-collage{--card-art:url('card-art/land-collage.svg')}
+.design-land-deco{--card-art:url('card-art/land-deco.svg')}

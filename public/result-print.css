@@ -1,0 +1,72 @@
+.result-promises{max-width:790px}
+.result-promises .promise-summary-grid{grid-template-columns:repeat(3,minmax(0,250px));gap:20px;justify-content:center}
+.result-promises .promise-summary{height:310px;min-height:310px;padding:24px;overflow:auto;transform:none}
+.result-promises .promise-summary:nth-child(2){transform:none}
+.result-scene .flip-face .card-bottom{justify-content:flex-end;background:none!important;padding:0}
+.result-scene .round-flip{background:none;color:#31594f;width:32px;height:32px;font-size:25px}
+.result-scene .flip-face .card-title{width:100%;background:#fffaf0e8;border-radius:8px;padding:10px 12px;box-shadow:0 2px 9px #243c3222}
+.source-credit{margin:24px 0 0;text-align:center;color:#bbcbbd;font-size:13px;line-height:1.7}
+.source-credit a{color:#e8d395;text-decoration:underline;text-underline-offset:3px}
+#print-root{display:none}
+@media(max-width:800px){.result-promises .promise-summary{height:260px;min-height:260px;padding:15px}}
+@media(max-width:650px){.result-promises .promise-summary-grid{grid-template-columns:1fr;max-width:320px;margin-inline:auto}.result-promises .promise-summary{height:225px;min-height:225px}}
+@page{size:A4 portrait;margin:10mm}
+@media print{
+  html,body{background:#fff!important;color:#233f39!important;margin:0!important}
+  body.printing-cards>:not(#print-root),body.printing-report>:not(#print-root){display:none!important}
+  body.printing-cards #print-root,body.printing-report #print-root{display:block!important}
+  #print-root{font-family:system-ui,-apple-system,'Apple SD Gothic Neo',sans-serif;color:#233f39}
+  .print-sheet{break-after:page;page-break-after:always;height:270mm;box-sizing:border-box}
+  .print-sheet:last-child{break-after:auto;page-break-after:auto}
+  .print-heading h1{font-size:17pt;margin:0 0 2mm}
+  .print-heading p,.print-guide{font-size:9pt;color:#52635c;line-height:1.5;margin:0}
+  .paper-row{display:flex;justify-content:center;gap:6mm;margin:12mm auto 0}
+  .paper-card{position:relative;width:58mm;height:72mm;flex:0 0 58mm;border:1px dashed #536a60;border-radius:2mm;overflow:hidden;background:var(--print-color);print-color-adjust:exact;-webkit-print-color-adjust:exact;box-sizing:border-box}
+  .paper-art{position:absolute;width:100%;height:100%;inset:0;object-fit:cover}
+  .paper-content{position:absolute;inset:5mm 4mm;display:flex;flex-direction:column;padding:3mm;background:#fffaf0ed;border-radius:1mm;overflow:hidden;overflow-wrap:anywhere;white-space:pre-wrap}
+  .paper-content small{font-size:8pt;font-weight:700;color:#526d60}
+  .paper-content strong{font-family:'Noto Serif KR',Georgia,serif;font-size:12pt;line-height:1.55;word-break:keep-all;margin:auto 0;max-height:100%;overflow:hidden}
+  .paper-content span{font-size:8pt;color:#526d60;text-align:right}
+  .print-guide{margin-top:6mm}
+  .print-report header{border-bottom:2px solid #607d6b;padding-bottom:5mm;margin-bottom:6mm}
+  .print-report header small{font-size:10pt;color:#6c7e70}
+  .print-report h1{font-family:'Noto Serif KR',Georgia,serif;font-size:22pt;margin:2mm 0}
+  .print-report header p{font-size:10pt;margin:0}
+  .report-card{border:1px solid #a6b6ab;border-radius:3mm;padding:4mm 6mm;margin:0 0 5mm;break-inside:avoid;page-break-inside:avoid}
+  .report-card h2{font-family:'Noto Serif KR',Georgia,serif;font-size:14pt;margin:0 0 3mm}
+  .report-card h2 span{font-size:10pt;color:#697e70}
+  .report-card div{margin:0 0 3mm}
+  .report-card h3{font-size:9pt;color:#567463;margin:0 0 1mm}
+  .report-card p{font-size:11pt;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;margin:0}
+  .print-report footer{font-size:8pt;color:#65756b;border-top:1px solid #ccd6c9;padding-top:3mm;margin-top:6mm}
+  .print-report footer a{color:#365d50}
+}
+/* Mirror the physical card layout for overflow checks before opening print. */
+.print-probe{position:fixed;left:-10000px;top:0;visibility:hidden;display:block;width:190mm;font-family:system-ui,-apple-system,'Apple SD Gothic Neo',sans-serif}
+.print-probe .paper-row{display:flex;gap:6mm}
+.print-probe .paper-card{position:relative;width:58mm;height:72mm;flex:0 0 58mm;overflow:hidden;box-sizing:border-box}
+.print-probe .paper-art{position:absolute;width:100%;height:100%;object-fit:cover}
+.print-probe .paper-content{position:absolute;inset:5mm 4mm;display:flex;flex-direction:column;padding:3mm;overflow:hidden;overflow-wrap:anywhere;white-space:pre-wrap}
+.print-probe .paper-content small,.print-probe .paper-content span{font-size:8pt;flex:none}
+.print-probe .paper-content strong{font-family:'Noto Serif KR',Georgia,serif;line-height:1.55;word-break:keep-all;margin:auto 0;max-height:100%;overflow:hidden}
+@media print{
+  .paper-row{flex-direction:column;align-items:center;justify-content:flex-start;gap:5mm;margin:8mm auto 0}
+  .paper-card{width:var(--paper-width);height:var(--paper-height);flex:0 0 var(--paper-height)}
+}
+.print-probe .paper-row{flex-direction:column;align-items:center;gap:5mm}
+.print-probe .paper-card{width:var(--paper-width);height:var(--paper-height);flex:0 0 var(--paper-height)}
+@media print{.paper-content strong{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:var(--max-lines);line-clamp:var(--max-lines);overflow:hidden;white-space:pre-wrap;max-height:100%}}
+/* Every physical card is paired with its reverse on the same A4 sheet. */
+@media print{
+  .print-sheet{display:flex;width:var(--page-width);height:var(--page-height);align-items:center;justify-content:center;flex-direction:column;gap:5mm;margin:0;break-after:page;page-break-after:always;overflow:hidden}
+  .print-sheet:last-child{break-after:auto;page-break-after:auto}
+  .print-pair{display:flex;gap:5mm;break-inside:avoid;page-break-inside:avoid}
+  .print-pair .paper-card{position:relative;width:var(--paper-width);height:var(--paper-height);flex:0 0 var(--paper-width);box-sizing:border-box;overflow:hidden;border:1px dashed #536a60;border-radius:2mm;background:var(--print-color);print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .print-pair .paper-content{background:var(--print-panel);color:var(--print-ink)}
+  .print-pair .paper-content strong{color:var(--print-ink)}
+}
+/* Keep the portrait artwork upright on the cut card while placing the pair sideways on A4. */
+@media print{
+  .print-slot{position:relative;width:var(--paper-height);height:var(--paper-width);flex:0 0 var(--paper-height)}
+  .print-pair .paper-card{position:absolute;left:var(--paper-height);top:0;width:var(--paper-width);height:var(--paper-height);flex:none;transform-origin:top left;transform:rotate(90deg)}
+}
